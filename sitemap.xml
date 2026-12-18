@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://hlxlabs.org/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://hlxlabs.org/how-to-read-a-coa.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/hlr-3.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-Reta10mg.jpg</image:loc>
       <image:title>HLR-3 10mg certificate of analysis – HLX Labs</image:title>
@@ -35,10 +35,22 @@
       <image:loc>https://hlxlabs.com/assets/COA-HLR3-20mg-26100805.jpg</image:loc>
       <image:title>HLR-3 20mg, lot 26100805 certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-HLR3-10mg-26082605.jpg</image:loc>
+      <image:title>HLR-3 10mg, lot 26082605 certificate of analysis – HLX Labs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-HLR3-20mg-26090103.jpg</image:loc>
+      <image:title>HLR-3 20mg, lot 26090103 certificate of analysis – HLX Labs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-HLR3-20mg-26100805-2.jpg</image:loc>
+      <image:title>HLR-3 20mg, lot 26100805 (second report) certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/hlt-2.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-Tirz10mg.jpg</image:loc>
       <image:title>HLT-2 10mg certificate of analysis – HLX Labs</image:title>
@@ -55,10 +67,18 @@
       <image:loc>https://hlxlabs.com/assets/COA-Tirz60mg.jpg</image:loc>
       <image:title>HLT-2 60mg certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-HLT2-10mg-260502.jpg</image:loc>
+      <image:title>HLT-2 10mg, lot 260502 certificate of analysis – HLX Labs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-HLT2-30mg-26091603.jpg</image:loc>
+      <image:title>HLT-2 30mg, lot 26091603 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/hls-1.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26103002.jpg</image:loc>
       <image:title>HLS-1 certificate of analysis – HLX Labs</image:title>
@@ -66,7 +86,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/cagrilintide.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26120202.jpg</image:loc>
       <image:title>Cagrilintide certificate of analysis – HLX Labs</image:title>
@@ -74,7 +94,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/tesamorelin.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-Tesa10mg.jpg</image:loc>
       <image:title>Tesamorelin 10mg certificate of analysis – HLX Labs</image:title>
@@ -87,10 +107,14 @@
       <image:loc>https://hlxlabs.com/assets/COA-Tesa30mg.jpg</image:loc>
       <image:title>Tesamorelin 30mg certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-TESA-30mg-26300703.jpg</image:loc>
+      <image:title>Tesamorelin 30mg, lot 26300703 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/ipamorelin.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26112501.jpg</image:loc>
       <image:title>Ipamorelin certificate of analysis – HLX Labs</image:title>
@@ -98,7 +122,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/cjc-1295.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26091501.jpg</image:loc>
       <image:title>CJC-1295 certificate of analysis – HLX Labs</image:title>
@@ -106,7 +130,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/sermorelin.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26111801.jpg</image:loc>
       <image:title>Sermorelin certificate of analysis – HLX Labs</image:title>
@@ -114,7 +138,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/ghrp-2.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-261604.jpg</image:loc>
       <image:title>GHRP-2 certificate of analysis – HLX Labs</image:title>
@@ -122,7 +146,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/ghrp-6.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-261504.jpg</image:loc>
       <image:title>GHRP-6 certificate of analysis – HLX Labs</image:title>
@@ -130,15 +154,19 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/bpc-157.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26100201.jpg</image:loc>
       <image:title>BPC-157 certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-BPC157-10mg-26072501.jpg</image:loc>
+      <image:title>BPC-157 10mg, lot 26072501 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/tb-500.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26110304.jpg</image:loc>
       <image:title>TB-500 certificate of analysis – HLX Labs</image:title>
@@ -150,7 +178,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/ghk-cu.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26101303.jpg</image:loc>
       <image:title>GHK-Cu certificate of analysis – HLX Labs</image:title>
@@ -158,7 +186,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/kpv.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26100101.jpg</image:loc>
       <image:title>KPV certificate of analysis – HLX Labs</image:title>
@@ -166,15 +194,19 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/semax.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26111901.jpg</image:loc>
       <image:title>Semax certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-SEMAX-10mg-26082902.jpg</image:loc>
+      <image:title>Semax 10mg, lot 26082902 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/selank.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26112001.jpg</image:loc>
       <image:title>Selank certificate of analysis – HLX Labs</image:title>
@@ -182,11 +214,11 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/snap-8.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/mots-c.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-MOTS10mg.jpg</image:loc>
       <image:title>MOTS-C 10mg certificate of analysis – HLX Labs</image:title>
@@ -195,10 +227,18 @@
       <image:loc>https://hlxlabs.com/assets/COA-MOTS%2040mg.jpg</image:loc>
       <image:title>MOTS-C 40mg certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-MOTS-10mg-26070901.jpg</image:loc>
+      <image:title>MOTS-C 10mg, lot 26070901 certificate of analysis – HLX Labs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-MOTS-40mg-26091503.jpg</image:loc>
+      <image:title>MOTS-C 40mg, lot 26091503 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/epithalon.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26112101.jpg</image:loc>
       <image:title>Epithalon certificate of analysis – HLX Labs</image:title>
@@ -206,15 +246,19 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/nad-plus.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-260906.jpg</image:loc>
       <image:title>NAD+ certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-NAD-1000mg-262204.jpg</image:loc>
+      <image:title>NAD+ 1000mg, lot 262204 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/thymosin-alpha-1.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26310705.jpg</image:loc>
       <image:title>Thymosin Alpha-1 certificate of analysis – HLX Labs</image:title>
@@ -222,15 +266,19 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/pt-141.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26101602.jpg</image:loc>
       <image:title>PT-141 certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-PT141-10mg-261903.jpg</image:loc>
+      <image:title>PT-141 10mg, lot 261903 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/kisspeptin.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26072302.jpg</image:loc>
       <image:title>Kisspeptin certificate of analysis – HLX Labs</image:title>
@@ -238,7 +286,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/melanotan-i.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-261704.jpg</image:loc>
       <image:title>Melanotan I certificate of analysis – HLX Labs</image:title>
@@ -246,7 +294,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/melanotan-ii.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26102901.jpg</image:loc>
       <image:title>Melanotan II certificate of analysis – HLX Labs</image:title>
@@ -254,7 +302,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/dsip.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26112002.jpg</image:loc>
       <image:title>DSIP certificate of analysis – HLX Labs</image:title>
@@ -262,7 +310,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/vip.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-261004.jpg</image:loc>
       <image:title>VIP certificate of analysis – HLX Labs</image:title>
@@ -270,7 +318,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/glow.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-26110504.jpg</image:loc>
       <image:title>GLOW (GHK-Cu / TB-500 / BPC-157) certificate of analysis – HLX Labs</image:title>
@@ -278,15 +326,19 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/wolverine-stack.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-Wolverine.jpg</image:loc>
       <image:title>Wolverine Stack (BPC-157 / TB-500) certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-WOLVERINE-26091601.jpg</image:loc>
+      <image:title>Wolverine Stack (BPC-157 / TB-500) 10/10mg, lot 26091601 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/cjc-1295-ipa.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-CJC%205-5mg.jpg</image:loc>
       <image:title>CJC-1295-IPA 5/5mg certificate of analysis – HLX Labs</image:title>
@@ -298,7 +350,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/klow-cu.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-KLOW.jpg</image:loc>
       <image:title>KLOW-Cu (GHK-Cu / KPV / TB-500 / BPC-157) certificate of analysis – HLX Labs</image:title>
@@ -307,10 +359,14 @@
       <image:loc>https://hlxlabs.com/assets/COA-KLOW-26081802.jpg</image:loc>
       <image:title>KLOW-Cu (GHK-Cu / KPV / TB-500 / BPC-157) 50/10/10/10mg, lot 26081802 certificate of analysis – HLX Labs</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hlxlabs.com/assets/COA-KLOW-26091002.jpg</image:loc>
+      <image:title>KLOW-Cu (GHK-Cu / KPV / TB-500 / BPC-157) lot 26091002 certificate of analysis – HLX Labs</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/ss-31.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-SS-31-10mg.jpg</image:loc>
       <image:title>SS-31 10mg certificate of analysis – HLX Labs</image:title>
@@ -322,7 +378,7 @@
   </url>
   <url>
     <loc>https://hlxlabs.org/coa/igf-1-lr3.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://hlxlabs.com/assets/COA-262104.jpg</image:loc>
       <image:title>IGF-1 LR3 certificate of analysis – HLX Labs</image:title>
